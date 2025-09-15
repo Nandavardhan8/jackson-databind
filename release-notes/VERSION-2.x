@@ -353,6 +353,15 @@ Project: jackson-databind
 #1690: Prevent use of quoted number (index) for Enum deserialization via
   `MapperFeature.ALLOW_COERCION_OF_SCALARS`
  (requested by magdel@github)
+=======
+#2410: Block one more gadget type (CVE-2019-14540)
+  (reported by iSafeBlue@github / blue@ixsec.org)
+#2420: Block one more gadget type (no CVE allocated yet)
+  (reported by crazylirui@gmail.com)
+#2449: Block one more gadget type (cve CVE-2019-14540)
+  (reported by kingkk)
+#2460: Block one mode gadget type (ehcache, no CVE allocated yet)
+
 
 2.8.11.4 (25-Jul-2019)
 
