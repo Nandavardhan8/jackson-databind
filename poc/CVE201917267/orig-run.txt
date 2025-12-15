@@ -1,0 +1,20 @@
+Using Jackson: com.fasterxml.jackson.databind.ObjectMapper
+Payload: {"@class":"net.sf.ehcache.hibernate.EhcacheJtaTransactionManagerLookup"}
+Deserialization failed (blocked or class absent). Exception:
+com.fasterxml.jackson.databind.exc.InvalidTypeIdException: Could not resolve type id 'net.sf.ehcache.hibernate.EhcacheJtaTransactionManagerLookup' as a subtype of [simple type, class java.lang.Object]: no such class found
+ at [Source: (String)"{"@class":"net.sf.ehcache.hibernate.EhcacheJtaTransactionManagerLookup"}"; line: 1, column: 11]
+	at com.fasterxml.jackson.databind.exc.InvalidTypeIdException.from(InvalidTypeIdException.java:43)
+	at com.fasterxml.jackson.databind.DeserializationContext.invalidTypeIdException(DeserializationContext.java:1635)
+	at com.fasterxml.jackson.databind.DeserializationContext.handleUnknownTypeId(DeserializationContext.java:1187)
+	at com.fasterxml.jackson.databind.jsontype.impl.ClassNameIdResolver._typeFromId(ClassNameIdResolver.java:53)
+	at com.fasterxml.jackson.databind.jsontype.impl.ClassNameIdResolver.typeFromId(ClassNameIdResolver.java:44)
+	at com.fasterxml.jackson.databind.jsontype.impl.TypeDeserializerBase._findDeserializer(TypeDeserializerBase.java:156)
+	at com.fasterxml.jackson.databind.jsontype.impl.AsPropertyTypeDeserializer._deserializeTypedForId(AsPropertyTypeDeserializer.java:113)
+	at com.fasterxml.jackson.databind.jsontype.impl.AsPropertyTypeDeserializer.deserializeTypedFromObject(AsPropertyTypeDeserializer.java:97)
+	at com.fasterxml.jackson.databind.jsontype.impl.AsPropertyTypeDeserializer.deserializeTypedFromAny(AsPropertyTypeDeserializer.java:193)
+	at com.fasterxml.jackson.databind.deser.std.UntypedObjectDeserializer$Vanilla.deserializeWithType(UntypedObjectDeserializer.java:712)
+	at com.fasterxml.jackson.databind.deser.impl.TypeWrappedDeserializer.deserialize(TypeWrappedDeserializer.java:68)
+	at com.fasterxml.jackson.databind.ObjectMapper._readMapAndClose(ObjectMapper.java:4014)
+	at com.fasterxml.jackson.databind.ObjectMapper.readValue(ObjectMapper.java:3005)
+	at poc.CVE201917267PoC.main(CVE201917267PoC.java:23)
+>>> NOT VULNERABLE (patched or class not present).
